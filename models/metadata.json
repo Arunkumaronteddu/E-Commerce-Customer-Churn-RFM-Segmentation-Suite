@@ -1,0 +1,33 @@
+{
+  "churn_window_days": 90,
+  "observation_cutoff_date": "2026-09-01",
+  "snapshot_date": "2026-12-01",
+  "training_samples": 4274,
+  "training_churn_rate_pct": 63.94,
+  "best_model": "Calibrated Random Forest",
+  "metrics": {
+    "logistic_regression": {
+      "model": "Calibrated Logistic Regression",
+      "roc_auc": 0.8738,
+      "precision": 0.8351,
+      "recall": 0.8519,
+      "f1": 0.8434,
+      "accuracy": 0.7977,
+      "brier_score": 0.1386
+    },
+    "random_forest": {
+      "model": "Calibrated Random Forest",
+      "roc_auc": 0.8928,
+      "precision": 0.8424,
+      "recall": 0.8501,
+      "f1": 0.8462,
+      "accuracy": 0.8023,
+      "brier_score": 0.126
+    }
+  },
+  "scored_customers": 5000,
+  "current_90d_inactivity_rate_pct": 54.86,
+  "avg_predicted_churn_prob_pct": 64.17,
+  "total_predicted_ltv": 8146187.24,
+  "total_revenue_at_risk": 3115012.16
+}
